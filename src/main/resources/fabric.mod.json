@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "rainmod",
+  "version": "1.0.0",
+  "name": "Rain",
+  "description": "Realistic volumetric rain with wet ground and reflections",
+  "environment": "client",
+  "entrypoints": { "client": ["fun.cataclysm.rain.RainMod"] },
+  "mixins": ["rainmod.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
